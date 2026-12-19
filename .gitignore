@@ -1,0 +1,22 @@
+# Gradle & Android Studio
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+**/build/
+captures/
+.navigation/
+.cxx/
+
+# Release / Debug binaries & Keystores
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jks
+*.keystore
+
+# OS / Misc
+.DS_Store
+Thumbs.db
