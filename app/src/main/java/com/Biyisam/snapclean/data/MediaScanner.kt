@@ -1,4 +1,4 @@
-package com.snapclean.app.data
+﻿package com.Biyisam.snapclean.data
 
 import android.content.ContentResolver
 import android.content.ContentUris

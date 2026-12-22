@@ -1,4 +1,4 @@
-package com.snapclean.app.billing
+﻿package com.Biyisam.snapclean.billing
 
 import android.app.Activity
 import android.content.Context

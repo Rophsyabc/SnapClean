@@ -1,4 +1,4 @@
-package com.snapclean.app.ui
+﻿package com.Biyisam.snapclean.ui
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -31,7 +31,7 @@ import coil.compose.AsyncImage
 import coil.decode.VideoFrameDecoder
 import coil.request.ImageRequest
 import coil.request.videoFrameMillis
-import com.snapclean.app.data.MediaItem
+import com.Biyisam.snapclean.data.MediaItem
 import kotlin.math.roundToInt
 
 @Composable
@@ -275,7 +275,7 @@ fun SwipeCleanScreen(
                                     else -> String.format("%.1f KB", currentItem.sizeBytes / 1024.0)
                                 }
                                 Text(
-                                    text = "$sizeText • ${currentItem.name}",
+                                    text = "$sizeText â€¢ ${currentItem.name}",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     maxLines = 1
@@ -396,7 +396,7 @@ fun SwipeCleanScreen(
                 Spacer(modifier = Modifier.width(8.dp))
                 Text(
                     text = if (trashQueue.isNotEmpty()) {
-                        "Empty Trash (${trashQueue.size} items • ${String.format("%.1f MB", totalSavedMB)})"
+                        "Empty Trash (${trashQueue.size} items â€¢ ${String.format("%.1f MB", totalSavedMB)})"
                     } else {
                         "Trash is Empty"
                     },

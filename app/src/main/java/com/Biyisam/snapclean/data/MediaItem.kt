@@ -1,4 +1,4 @@
-package com.snapclean.app.data
+﻿package com.Biyisam.snapclean.data
 
 import android.net.Uri
 

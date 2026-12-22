@@ -1,4 +1,4 @@
-package com.snapclean.app
+﻿package com.Biyisam.snapclean
 
 import android.app.Application
 import coil.ImageLoader

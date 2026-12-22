@@ -1,4 +1,4 @@
-package com.snapclean.app.ui
+﻿package com.Biyisam.snapclean.ui
 
 import android.app.Activity
 import android.content.Intent
@@ -22,7 +22,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.revenuecat.purchases.Package
 import com.revenuecat.purchases.PackageType
-import com.snapclean.app.billing.BillingManager
+import com.Biyisam.snapclean.billing.BillingManager
 
 data class PaywallPlan(
     val id: String,
@@ -70,8 +70,8 @@ fun PaywallScreen(
             }
             sortedPackages.map { pkg ->
                 val badge = when (pkg.packageType) {
-                    PackageType.ANNUAL -> "MOST POPULAR • 3-DAY FREE TRIAL"
-                    PackageType.LIFETIME -> "PAY ONCE • OWN FOREVER"
+                    PackageType.ANNUAL -> "MOST POPULAR â€¢ 3-DAY FREE TRIAL"
+                    PackageType.LIFETIME -> "PAY ONCE â€¢ OWN FOREVER"
                     PackageType.WEEKLY -> "3-DAY FREE TRIAL"
                     else -> ""
                 }
@@ -97,7 +97,7 @@ fun PaywallScreen(
                     id = "\$rc_annual",
                     title = "Annual Access",
                     price = "$14.99 / yr",
-                    badge = "MOST POPULAR • 3-DAY FREE TRIAL",
+                    badge = "MOST POPULAR â€¢ 3-DAY FREE TRIAL",
                     isTrial = true,
                     packageType = PackageType.ANNUAL,
                     originalPackage = null
@@ -115,7 +115,7 @@ fun PaywallScreen(
                     id = "\$rc_lifetime",
                     title = "Lifetime Unlock",
                     price = "$19.99",
-                    badge = "PAY ONCE • OWN FOREVER",
+                    badge = "PAY ONCE â€¢ OWN FOREVER",
                     isTrial = false,
                     packageType = PackageType.LIFETIME,
                     originalPackage = null
@@ -201,7 +201,7 @@ fun PaywallScreen(
                     modifier = Modifier.padding(bottom = 8.dp)
                 ) {
                     Text(
-                        text = "⚡ SNAPCLEAN PRO",
+                        text = "âš¡ SNAPCLEAN PRO",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold,
@@ -224,7 +224,7 @@ fun PaywallScreen(
                 Spacer(modifier = Modifier.height(8.dp))
 
                 Text(
-                    text = "Unlimited duplicate photo & WhatsApp cleanup • 100% Offline & Private",
+                    text = "Unlimited duplicate photo & WhatsApp cleanup â€¢ 100% Offline & Private",
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -480,7 +480,7 @@ fun PaywallScreen(
                             }
                             .padding(4.dp)
                     )
-                    Text(" • ", color = MaterialTheme.colorScheme.outline)
+                    Text(" â€¢ ", color = MaterialTheme.colorScheme.outline)
                     Text(
                         text = "Terms of Use",
                         style = MaterialTheme.typography.labelSmall,

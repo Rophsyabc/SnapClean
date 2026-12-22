@@ -27,7 +27,7 @@ keytool -genkey -v -keystore snapclean-release.jks -keyalg RSA -keysize 2048 -va
 
 #### In RevenueCat Dashboard:
 1. Go to **Project Settings → Public API Keys** and copy your Android API key.
-2. In `app/src/main/java/com/snapclean/app/MainActivity.kt`, replace:
+2. In `app/src/main/java/com/Biyisam/snapclean/MainActivity.kt`, replace:
    ```kotlin
    apiKey = "goog_YOUR_REVENUECAT_PUBLIC_KEY"
    ```

@@ -1,4 +1,4 @@
-package com.snapclean.app.ads
+﻿package com.Biyisam.snapclean.ads
 
 import android.app.Activity
 import android.content.Context
@@ -18,11 +18,11 @@ import kotlinx.coroutines.flow.StateFlow
 object AdManager {
     private const val TAG = "SnapClean_AdManager"
 
-    // ─── Production AdMob Ad Unit IDs ─────────────────────────────────────────
+    // â”€â”€â”€ Production AdMob Ad Unit IDs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     private const val REWARDED_AD_UNIT_ID = "ca-app-pub-8347952847217732/6583818001"
     private const val INTERSTITIAL_AD_UNIT_ID = "ca-app-pub-8347952847217732/7624281988"
 
-    // ─── Cooldown: max 1 interstitial per 3 minutes ───────────────────────────
+    // â”€â”€â”€ Cooldown: max 1 interstitial per 3 minutes â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     private const val INTERSTITIAL_COOLDOWN_MS = 180_000L
     private var lastInterstitialShownTime = 0L
 
@@ -42,7 +42,7 @@ object AdManager {
 
     fun initialize(context: Context, isPro: Boolean = false) {
         if (isPro) {
-            Log.d(TAG, "Skipping AdMob initialization/preload — user is Pro")
+            Log.d(TAG, "Skipping AdMob initialization/preload â€” user is Pro")
             return
         }
 
@@ -56,7 +56,7 @@ object AdManager {
         }
     }
 
-    // ─── REWARDED ADS ─────────────────────────────────────────────────────────
+    // â”€â”€â”€ REWARDED ADS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
     fun loadRewardedAd(context: Context) {
         if (isLoadingRewarded || rewardedAd != null) return
@@ -108,7 +108,7 @@ object AdManager {
     ) {
         val ad = rewardedAd
         if (ad == null) {
-            Log.w(TAG, "showRewardedAd called but no ad loaded — triggering reload")
+            Log.w(TAG, "showRewardedAd called but no ad loaded â€” triggering reload")
             loadRewardedAd(activity)
             onAdClosedOrUnavailable()
             return
@@ -144,7 +144,7 @@ object AdManager {
         }
     }
 
-    // ─── INTERSTITIAL ADS ─────────────────────────────────────────────────────
+    // â”€â”€â”€ INTERSTITIAL ADS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
     fun loadInterstitialAd(context: Context) {
         if (isLoadingInterstitial || interstitialAd != null) return
@@ -193,7 +193,7 @@ object AdManager {
         onAfterAd: () -> Unit
     ) {
         if (isPro) {
-            Log.d(TAG, "Skipping interstitial — user is Pro")
+            Log.d(TAG, "Skipping interstitial â€” user is Pro")
             onAfterAd()
             return
         }
@@ -203,7 +203,7 @@ object AdManager {
         val ad = interstitialAd
 
         if (ad == null) {
-            Log.w(TAG, "Interstitial not ready — triggering reload")
+            Log.w(TAG, "Interstitial not ready â€” triggering reload")
             loadInterstitialAd(activity)
             onAfterAd()
             return
@@ -211,7 +211,7 @@ object AdManager {
 
         if (!cooldownPassed) {
             val remainingS = (INTERSTITIAL_COOLDOWN_MS - (now - lastInterstitialShownTime)) / 1000
-            Log.d(TAG, "Interstitial on cooldown — ${remainingS}s remaining")
+            Log.d(TAG, "Interstitial on cooldown â€” ${remainingS}s remaining")
             onAfterAd()
             return
         }

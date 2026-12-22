@@ -1,4 +1,4 @@
-package com.snapclean.app.ui
+﻿package com.Biyisam.snapclean.ui
 
 import android.content.Intent
 import android.widget.Toast
@@ -36,7 +36,7 @@ import coil.compose.AsyncImage
 import coil.decode.VideoFrameDecoder
 import coil.request.ImageRequest
 import coil.request.videoFrameMillis
-import com.snapclean.app.data.MediaItem
+import com.Biyisam.snapclean.data.MediaItem
 
 enum class ClutterTab(val label: String) {
     ALL("All Clutter"),
@@ -206,7 +206,7 @@ fun GridCleanScreen(
                     )
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
-                        text = "${item.bucketName} • ${formatFileSize(item.sizeBytes)}",
+                        text = "${item.bucketName} â€¢ ${formatFileSize(item.sizeBytes)}",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -306,14 +306,14 @@ fun GridCleanScreen(
                         Spacer(modifier = Modifier.height(2.dp))
                         if (isPro) {
                             Text(
-                                text = "Pro Unlimited Active • Ad-Free",
+                                text = "Pro Unlimited Active â€¢ Ad-Free",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.secondary,
                                 fontWeight = FontWeight.SemiBold
                             )
                         } else {
                             Text(
-                                text = "$remainingFreeDeletes free cleanups left today • Tap Go Pro",
+                                text = "$remainingFreeDeletes free cleanups left today â€¢ Tap Go Pro",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.primary,
                                 fontWeight = FontWeight.Medium,
@@ -681,7 +681,7 @@ fun GridCleanScreen(
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(
                         text = if (selectedCount > 0) {
-                            "Delete Selected ($selectedCount items • ${formatFileSize(selectedTotalBytes)})"
+                            "Delete Selected ($selectedCount items â€¢ ${formatFileSize(selectedTotalBytes)})"
                         } else {
                             "Select Items to Delete"
                         },

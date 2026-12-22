@@ -1,4 +1,4 @@
-package com.snapclean.app.ui.theme
+﻿package com.Biyisam.snapclean.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

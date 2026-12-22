@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.snapclean.app"
+    namespace = "com.Biyisam.snapclean"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.snapclean.app"
+        applicationId = "com.Biyisam.snapclean"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

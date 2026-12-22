@@ -1,4 +1,4 @@
-package com.snapclean.app
+﻿package com.Biyisam.snapclean
 
 import android.Manifest
 import android.app.Activity
@@ -24,15 +24,15 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.google.android.play.core.review.ReviewManagerFactory
-import com.snapclean.app.ads.AdManager
-import com.snapclean.app.billing.BillingManager
-import com.snapclean.app.data.MediaDeleter
-import com.snapclean.app.data.MediaItem
-import com.snapclean.app.data.MediaScanner
-import com.snapclean.app.ui.GridCleanScreen
-import com.snapclean.app.ui.PaywallScreen
-import com.snapclean.app.ui.SwipeCleanScreen
-import com.snapclean.app.ui.theme.SnapCleanTheme
+import com.Biyisam.snapclean.ads.AdManager
+import com.Biyisam.snapclean.billing.BillingManager
+import com.Biyisam.snapclean.data.MediaDeleter
+import com.Biyisam.snapclean.data.MediaItem
+import com.Biyisam.snapclean.data.MediaScanner
+import com.Biyisam.snapclean.ui.GridCleanScreen
+import com.Biyisam.snapclean.ui.PaywallScreen
+import com.Biyisam.snapclean.ui.SwipeCleanScreen
+import com.Biyisam.snapclean.ui.theme.SnapCleanTheme
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
@@ -310,7 +310,7 @@ fun SnapCleanApp() {
                             )
                         } else {
                             Text(
-                                text = "100% on-device • No cloud uploads",
+                                text = "100% on-device â€¢ No cloud uploads",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
